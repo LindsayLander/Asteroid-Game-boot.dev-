@@ -1,3 +1,4 @@
 .python-version
 README.md
 __pycache__/
+game_state.jsonl
