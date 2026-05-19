@@ -39,11 +39,13 @@ def main():
 		updatable.update(dt)
 		for entity in drawable:
 			entity.draw(screen)
-#		for entity in asteroids:
-#			if entity.collides_with(player):
-#				log_event("player_hit")
-#				print("Game over!")
-#				sys.exit()
+
+		for entity in asteroids:
+			if entity.collides_with(player):
+				log_event("player_hit")
+				print("Game over!")
+				sys.exit()
+
 		dt = clock.tick(60) / 1000
 		pygame.display.flip()
 if __name__ == "__main__":
